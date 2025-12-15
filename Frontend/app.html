@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BudgetTracker</title>
+<link rel="stylesheet" href="app.css">
+
+<div class="container">
+  <!-- X BUTTON INSIDE CONTAINER -->
+  <a href="index.html" class="close-btn">✕</a>
+
+  <div class="header">Budget App</div>
+  <div class="sub">Smart Money. Simplified.</div>
+
+  <div class="balance-box">
+      <div>Current Balance</div>
+      <div class="balance-amount" id="balance">₦0.00</div>
+      <small>Net Worth</small>
+  </div>
+
+  <div class="grid">
+    <div class="box">
+      <h3>Transaction History</h3>
+      <div id="history-list"></div>
+    </div>
+
+    <div class="box">
+      <h3>New Transaction</h3>
+      <input type="text" id="desc" placeholder="Description" />
+      <select id="type">
+        <option value="Select">Select</option>
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <input type="number" id="amount" placeholder="Amount" />
+      <button onclick="addTransaction()">Add Transaction</button>
+    </div>
+  </div>
+</div>
+ <script src="./js/main.js"></script>
+ 
+
+
+</body>
+</html>
