@@ -3,6 +3,8 @@ const dotenv = require("dotenv");
 const connectDB = require("./config/db");
 const router = require("./routes/transactionRoutes")
 const app = express();
+const myEnv = {};
+dotenv.config({ processEnv: myEnv });
 const cors = require("cors")
 app.use(cors()); 
 app.use(express.json());
@@ -28,10 +30,9 @@ app.get("/", (req, res) => {
 app.use((err, req, res, next) => {
   console.error(err.stack);
   res.status(err.status || 500).json({error:err.message ||"Something broke!"});
-});
-
+}); 
 // Start server
-const PORT = process.env.PORT || 5000;
+const PORT = myEnv.PORT || process.env.PORT || 5000;
 app.listen(PORT, async() => {
   try {
     await connectDB();
