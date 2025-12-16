@@ -1,4 +1,5 @@
-const baseUrl = 'http://localhost:5000/api';
+// const baseUrl = 'http://localhost:5000/api';
+const baseUrl = 'https://budget-app-dh3f.onrender.com/api';
 
  const routes = {
     get_transactions: "/transactions",

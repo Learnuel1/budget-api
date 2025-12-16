@@ -1,9 +1,9 @@
 const { connect } = require("mongoose");
-// require("dotenv").config() 
+require("dotenv").config() 
 const connectDB = async () => {
   try {
     console.log(`MongoDB Connecting...`);
-     await connect("mongodb://localhost:27017/transactionDB");
+     await connect(process.env.MONGO_URI);
     console.log(`MongoDB Connected:`);
   } catch (error) { 
     console.error(`Error: ${error.message}`);

@@ -1,5 +1,5 @@
 const express = require("express");
-// const dotenv = require("dotenv");
+const dotenv = require("dotenv");
 const connectDB = require("./config/db");
 const router = require("./routes/transactionRoutes")
 const app = express();
